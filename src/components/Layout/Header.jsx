@@ -60,7 +60,7 @@ const Header = () => {
             command="show-modal"
             commandfor="mobile-menu"
             className={`-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 cursor-pointer ${
-              isScrolled ? 'text-navy dark:text-white' : 'text-white'
+              isScrolled ? 'text-navy' : 'text-white'
             }`}
           >
             <span className="sr-only">Open main menu</span>
@@ -156,7 +156,12 @@ const Header = () => {
                   <img
                     src={logo}
                     alt="Five Loop Logo"
-                    className="h-10 w-auto transition-all duration-200"
+                    className="h-10 w-auto transition-all duration-200 dark:hidden"
+                  />
+                  <img
+                    src={logoWhite}
+                    alt="Five Loop Logo"
+                    className="h-10 w-auto transition-all duration-200 hidden dark:block"
                   />
                 </Link>
                 <button

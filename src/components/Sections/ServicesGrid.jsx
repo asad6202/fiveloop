@@ -18,7 +18,7 @@ const ServicesGrid = () => {
                 }
             },
             {
-                threshold:0.3
+                threshold: 0.05
             }
         );
         if(sectionRef.current){
