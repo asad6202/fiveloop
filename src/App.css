@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-display: "Syne", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --color-navy: var(--navy);
+  --color-navy-light: var(--navy-light);
+  --color-navy-muted: var(--navy-muted);
+  --color-gold: var(--gold);
+  --color-gold-hover: var(--gold-hover);
+  --color-gold-subtle: var(--gold-subtle);
+  --color-text-primary: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+  --color-bg-subtle: var(--bg-subtle);
+  --color-border: var(--border);
+  --text-xs: var(--text-xs);
+  --text-sm: var(--text-sm);
+  --text-base: var(--text-base);
+  --text-lg: var(--text-lg);
+  --text-xl: var(--text-xl);
+  --text-2xl: var(--text-2xl);
+  --text-3xl: var(--text-3xl);
+  --text-4xl: var(--text-4xl);
+  --text-5xl: var(--text-5xl);
+  --text-6xl: var(--text-6xl);
+  --text-7xl: var(--text-7xl);
+  --spacing-section-py: var(--section-py);
+  --spacing-section-py-large: var(--section-py-large);
+}
+
+:root {
+  /* Fonts */
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Scale */
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.875rem;   /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg:   1.125rem;   /* 18px */
+  --text-xl:   1.25rem;    /* 20px */
+  --text-2xl:  1.5rem;     /* 24px */
+  --text-3xl:  1.875rem;   /* 30px */
+  --text-4xl:  2.25rem;    /* 36px */
+  --text-5xl:  3rem;       /* 48px */
+  --text-6xl:  3.75rem;    /* 60px */
+  --text-7xl:  4.5rem;     /* 72px */
+
+  --section-py:        5rem;
+  --section-py-large:  7rem;
+  --container-max:     1200px;
+  --container-px:      1.5rem;
+
+  /* Brand */
+  --navy:           #162445;   /* primary brand — headers, footer, dark sections */
+  --navy-light:     #1E3260;   /* hover state of navy elements */
+  --navy-muted:     #243554;   /* subtle navy backgrounds */
+  --gold:           #F59E0B;   /* accent — CTAs, highlights, hover underlines */
+  --gold-hover:     #D97706;   /* gold hover state */
+  --gold-subtle:    #FEF3C7;   /* gold tint backgrounds */
+
+  /* Neutrals */
+  --white:          #FFFFFF;
+  --bg:             #FFFFFF;
+  --bg-subtle:      #F7F8FA;   /* off-white section backgrounds */
+  --border:         #E4E7ED;
+  --text-primary:   #0D1B2A;   /* near black, not pure */
+  --text-muted:     #6B7A99;   /* secondary text */
+  --text-on-navy:   #FFFFFF;
+  --text-on-gold:   #0D1B2A;   /* dark text on gold buttons */
+
+  /* Semantic */
+  --card-bg:        #FFFFFF;
+  --card-border:    #E4E7ED;
+  --card-hover-border: #F59E0B;  /* gold border on card hover */
+}
+
+.dark {
+  --bg:             #0D1424;
+  --bg-subtle:      #162445;
+  --border:         #243554;
+  --text-primary:   #F0F4FF;
+  --text-muted:     #8A9BBE;
+  --card-bg:        #162445;
+  --card-border:    #243554;
+}
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
