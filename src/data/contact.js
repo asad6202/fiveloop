@@ -26,11 +26,11 @@ export const serviceOptions = [
 ];
 
 export const contactDetails = {
-  email: 'info@thefiveloop.com',
-  location: 'Gulberg, Lahore, Pakistan',
+  email: 'hr@thefiveloop.com',
+  location: 'KickStart Co Working Space, Nawab Town, Raiwind Road, Lahore',
   // TODO: Replace with confirmed company profile URLs
-  linkedin: 'https://linkedin.com',
-  github: 'https://github.com',
+  linkedin: 'https://www.linkedin.com/company/fiveloop1122/',
+  
 };
 
 export const contactFaqCategories = [
@@ -130,7 +130,7 @@ export const contactFaqCategories = [
       {
         question: 'Where is FiveLoop based?',
         answer:
-          'We are based in Gulberg, Lahore, Pakistan, and work with clients worldwide. Primary email: info@thefiveloop.com.',
+          'We are based in Gulberg, Lahore, Pakistan, and work with clients worldwide. Primary email: hr@thefiveloop.com.',
       },
       {
         question: 'Do clients get GitHub access?',
@@ -173,7 +173,7 @@ export const aiKnowledgeBase = [
   {
     id: 'cta',
     title: 'How do I start a project?',
-    body: 'Use the contact form on this page or email info@thefiveloop.com. We reply within 24 hours and can schedule a free discovery call.',
+    body: 'Use the contact form on this page or email hr@thefiveloop.com. We reply within 24 hours and can schedule a free discovery call.',
     tags: ['contact', 'process'],
   },
   {
@@ -219,7 +219,7 @@ export function answerFromKnowledgeBase(query) {
   if (!scored.length || scored[0].score < 2) {
     return {
       answer:
-        'I could not find a confident answer in FiveLoop’s verified knowledge base. Email info@thefiveloop.com or send a note through the form — the team will follow up within 24 hours.',
+        'I could not find a confident answer in FiveLoop’s verified knowledge base. Email hr@thefiveloop.com or send a note through the form — the team will follow up within 24 hours.',
       matched: null,
       confident: false,
     };

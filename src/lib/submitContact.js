@@ -21,7 +21,7 @@
  *
  * TODO: Wire to Resend (or equivalent) on the server:
  *  - Validate required fields
- *  - Email FiveLoop at info@thefiveloop.com
+ *  - Email FiveLoop at hr@thefiveloop.com
  *  - Send auto-reply to the user
  */
 
@@ -34,7 +34,7 @@ export class ContactSubmitError extends Error {
 }
 
 export function getContactApiUrl() {
-  return import.meta.env.VITE_CONTACT_API_URL || '';
+  return import.meta.env.VITE_CONTACT_API_URL || '/api/contact';
 }
 
 export function isContactApiConfigured() {
@@ -56,7 +56,7 @@ export async function submitContactForm(payload) {
 
   if (!endpoint) {
     throw new ContactSubmitError(
-      'Contact form delivery is not configured yet. Email us at info@thefiveloop.com',
+      'Contact form delivery is not configured yet. Email us at hr@thefiveloop.com',
       { code: 'NOT_CONFIGURED' },
     );
   }
@@ -73,12 +73,12 @@ export async function submitContactForm(payload) {
     });
   } catch {
     throw new ContactSubmitError(
-      'Something went wrong. Email us at info@thefiveloop.com',
+      'Something went wrong. Email us at hr@thefiveloop.com',
       { code: 'NETWORK_ERROR' },
     );
   }
 
-  let data = null;
+  let data;
   try {
     data = await response.json();
   } catch {
@@ -87,7 +87,7 @@ export async function submitContactForm(payload) {
 
   if (!response.ok || data?.success !== true) {
     throw new ContactSubmitError(
-      data?.error || 'Something went wrong. Email us at info@thefiveloop.com',
+      data?.error || 'Something went wrong. Email us at hr@thefiveloop.com',
       { code: 'API_ERROR' },
     );
   }

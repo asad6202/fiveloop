@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 
 const FadeUp = ({ delay = 0, children, className = '', ...props }) => {

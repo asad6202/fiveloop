@@ -1,5 +1,3 @@
-import React from 'react';
-
 const SlashDivider = ({ className = '', ...props }) => {
   return (
     <div className={`flex justify-center items-center my-4 ${className}`} {...props}>

@@ -124,9 +124,16 @@ const BlogDetails = () => {
           </p>
 
           <div
-            className={`mt-8 aspect-[21/9] max-h-[360px] rounded-xl bg-gradient-to-br ${post.coverGradient} overflow-hidden`}
-            aria-hidden="true"
-          />
+            className={`mt-8 aspect-[21/9] max-h-[360px] rounded-xl bg-gradient-to-br ${post.coverGradient} overflow-hidden relative`}
+          >
+            {post.coverImage && (
+              <img
+                src={post.coverImage}
+                alt={post.title}
+                className="h-full w-full object-cover"
+              />
+            )}
+          </div>
         </div>
       </section>
 

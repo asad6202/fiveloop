@@ -2,6 +2,17 @@
  * Centralized blog content.
  * Vite SPA: posts are data (not MDX). Add new entries here.
  */
+import ragSystemsImg from '../assets/blog/rag-systems.jpg';
+import aiPlaybookImg from '../assets/blog/ai-playbook.jpg';
+import aiTeamsImg from '../assets/blog/ai-teams.jpg';
+import aiAgentsImg from '../assets/blog/ai-agents.jpg';
+import nestjsApiImg from '../assets/blog/nestjs-api.jpg';
+import realtimeDataImg from '../assets/blog/realtime-data.jpg';
+import webDevImg from '../assets/web-dev.jpg';
+import fintechImg from '../assets/fintech.jpg';
+import customSoftwareImg from '../assets/custom-software.jpg';
+import mobileAppImg from '../assets/mobile-app.jpg';
+import heroSoftwareImg from '../assets/hero_software.png';
 
 export const blogPosts = [
   {
@@ -17,6 +28,7 @@ export const blogPosts = [
       role: 'AI Practice',
       initials: 'FL',
     },
+    coverImage: ragSystemsImg,
     coverGradient: 'from-navy via-[#1E3260] to-[#0f1a2e]',
     related: [
       'ai-implementation-playbook',
@@ -81,6 +93,7 @@ export const blogPosts = [
       role: 'AI Practice',
       initials: 'FL',
     },
+    coverImage: aiPlaybookImg,
     coverGradient: 'from-[#162445] via-navy-light to-[#243554]',
     related: [
       'rag-systems-production-guide',
@@ -144,6 +157,7 @@ export const blogPosts = [
       role: 'AI Practice',
       initials: 'FL',
     },
+    coverImage: aiTeamsImg,
     coverGradient: 'from-[#0f1a2e] via-navy to-[#1a2744]',
     related: [
       'ai-implementation-playbook',
@@ -208,6 +222,7 @@ export const blogPosts = [
       role: 'AI Practice',
       initials: 'FL',
     },
+    coverImage: aiAgentsImg,
     coverGradient: 'from-navy-light via-navy to-[#121c33]',
     related: [
       'rag-systems-production-guide',
@@ -271,6 +286,7 @@ export const blogPosts = [
       role: 'Backend Practice',
       initials: 'FL',
     },
+    coverImage: nestjsApiImg,
     coverGradient: 'from-navy via-navy-light to-[#243554]',
     related: ['stripe-webhooks-production', 'postgres-indexes-that-matter'],
     content: [
@@ -330,6 +346,7 @@ export const blogPosts = [
       role: 'Modernization Practice',
       initials: 'FL',
     },
+    coverImage: webDevImg,
     coverGradient: 'from-[#1a2744] via-navy to-[#0f1a2e]',
     related: ['wordpress-headless-when-it-makes-sense', 'shipping-saas-mvp-fast'],
     content: [
@@ -389,6 +406,7 @@ export const blogPosts = [
       role: 'Realtime Systems',
       initials: 'FL',
     },
+    coverImage: realtimeDataImg,
     coverGradient: 'from-navy-light via-navy to-[#121c33]',
     related: ['react-native-production-checklist', 'why-nestjs-over-express'],
     content: [
@@ -448,6 +466,7 @@ export const blogPosts = [
       role: 'Payments Practice',
       initials: 'FL',
     },
+    coverImage: fintechImg,
     coverGradient: 'from-[#1e2a4a] via-navy to-[#162445]',
     related: ['why-nestjs-over-express', 'shipping-saas-mvp-fast'],
     content: [
@@ -507,6 +526,7 @@ export const blogPosts = [
       role: 'Data Practice',
       initials: 'FL',
     },
+    coverImage: realtimeDataImg,
     coverGradient: 'from-[#243554] via-navy to-[#0d1524]',
     related: ['why-nestjs-over-express', 'rebuilding-legacy-php-nextjs'],
     content: [
@@ -566,6 +586,7 @@ export const blogPosts = [
       role: 'Product Engineering',
       initials: 'FL',
     },
+    coverImage: customSoftwareImg,
     coverGradient: 'from-navy via-[#1a2d55] to-navy-light',
     related: ['stripe-webhooks-production', 'why-nestjs-over-express'],
     content: [
@@ -625,6 +646,7 @@ export const blogPosts = [
       role: 'Web Platforms',
       initials: 'FL',
     },
+    coverImage: heroSoftwareImg,
     coverGradient: 'from-[#162445] via-[#1E3260] to-[#0b1322]',
     related: ['rebuilding-legacy-php-nextjs', 'shipping-saas-mvp-fast'],
     content: [
@@ -684,6 +706,7 @@ export const blogPosts = [
       role: 'Mobile Practice',
       initials: 'FL',
     },
+    coverImage: mobileAppImg,
     coverGradient: 'from-[#121c33] via-navy to-[#1E3260]',
     related: ['redis-websocket-leaderboards', 'shipping-saas-mvp-fast'],
     content: [
