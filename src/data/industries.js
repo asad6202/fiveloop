@@ -2,8 +2,7 @@ import { Landmark,  HeartPulse,
   GraduationCap,
   ShoppingCart,
   Truck,
-  Building2,
-  Plane, } from "lucide-react";
+  Building2 } from "lucide-react";
 
 
 export const industries = [

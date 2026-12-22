@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useMotionValue, animate, useInView } from 'framer-motion';
 
 const CountUp = ({ target, suffix = '', prefix = '', duration = 2, className = '' }) => {

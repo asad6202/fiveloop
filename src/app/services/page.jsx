@@ -60,7 +60,7 @@ const Services = () => {
           lg:grid-cols-2
           gap-8
         ">
-            {services.map((service, index) => {
+            {services.map((service) => {
               const Icon = service.icon;
               return (
                 <Link key={service.slug}

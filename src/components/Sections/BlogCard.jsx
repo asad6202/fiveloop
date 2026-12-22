@@ -14,10 +14,17 @@ const BlogCard = ({ post }) => {
         aria-label={`Read post: ${post.title}`}
       >
         <div
-          className={`aspect-video bg-gradient-to-br ${post.coverGradient || 'from-navy to-navy-light'} relative`}
+          className={`aspect-video bg-gradient-to-br ${post.coverGradient || 'from-navy to-navy-light'} relative overflow-hidden`}
         >
-          <div className="absolute inset-0 flex items-end p-5">
-            <span className="font-display text-white/90 text-lg font-bold line-clamp-2">
+          {post.coverImage && (
+            <img
+              src={post.coverImage}
+              alt={post.title}
+              className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+          )}
+          <div className="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/35 to-transparent flex items-end p-5">
+            <span className="font-display text-white/95 text-lg font-bold line-clamp-2">
               {post.title}
             </span>
           </div>

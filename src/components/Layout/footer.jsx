@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { FaLinkedin } from 'react-icons/fa';
 import fiveloopLogo from '../../assets/footer-logo.png';
@@ -67,13 +66,13 @@ const Footer = () => {
           <div className="flex flex-col gap-4">
             <h6 className="text-sm font-semibold uppercase tracking-wider mb-2 text-white">Contact</h6>
             <div className="flex flex-col gap-2 text-sm text-white/60">
-              <a href="mailto:info@thefiveloop.com" className="hover:text-gold transition-colors duration-150">
-                info@thefiveloop.com
+              <a href="mailto:hr@thefiveloop.com" className="hover:text-gold transition-colors duration-150">
+                hr@thefiveloop.com
               </a>
               <span>KickStart Co Working Space, Nawab Town, Raiwind Road, Lahore</span>
             </div>
             <div className="flex gap-4 mt-2 text-sm text-white/60">
-              <a href="https://www.linkedin.com/company/fiveloop1122/posts/?feedView=all" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors duration-150 flex items-center" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/company/fiveloop1122/" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors duration-150 flex items-center" aria-label="LinkedIn">
               <FaLinkedin size={20} className="mr-2" /></a>
             </div>
           </div>

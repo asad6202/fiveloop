@@ -1,5 +1,3 @@
-import React from 'react';
-
 const Badge = ({ variant = 'default', children, className = '', ...props }) => {
   const baseStyles = 'inline-flex items-center font-medium text-xs px-3 py-1 rounded-full transition-colors duration-200';
 

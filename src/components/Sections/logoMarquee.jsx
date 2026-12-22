@@ -1,4 +1,3 @@
-import React from 'react'
 import {FaReact, FaNodeJs, FaDocker, FaAws} from 'react-icons/fa'
 import {
   SiNextdotjs,

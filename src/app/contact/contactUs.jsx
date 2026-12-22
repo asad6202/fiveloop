@@ -1,4 +1,4 @@
-import { useId, useMemo, useState } from 'react';
+import { useId, useState } from 'react';
 import {
   CheckCircle,
   ChevronDown,
@@ -6,7 +6,7 @@ import {
   Mail,
   MapPin,
 } from 'lucide-react';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
+import { FaLinkedin } from 'react-icons/fa';
 import {
   budgetOptions,
   contactDetails,
@@ -15,7 +15,6 @@ import {
   serviceOptions,
 } from '../../data/contact';
 import {
-  isContactApiConfigured,
   submitContactForm,
 } from '../../lib/submitContact';
 import AskFiveLoopAI from '../../components/Sections/AskFiveLoopAI';
@@ -70,8 +69,6 @@ const ContactUs = () => {
   const [status, setStatus] = useState('idle'); // idle | loading | success | error
   const [submitError, setSubmitError] = useState('');
   const [openFaq, setOpenFaq] = useState('');
-
-  const apiConfigured = useMemo(() => isContactApiConfigured(), []);
 
   const updateField = (field, value) => {
     setValues((prev) => ({ ...prev, [field]: value }));
@@ -133,7 +130,7 @@ const ContactUs = () => {
       setStatus('error');
       setSubmitError(
         error?.message ||
-          'Something went wrong. Email us at info@thefiveloop.com',
+          'Something went wrong. Email us at hr@thefiveloop.com',
       );
     }
   };
@@ -225,31 +222,11 @@ const ContactUs = () => {
                   <FaLinkedin size={18} aria-hidden="true" />
                   LinkedIn
                 </a>
-                <a
-                  href={contactDetails.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-text-muted hover:text-navy transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 rounded"
-                >
-                  <FaGithub size={18} aria-hidden="true" />
-                  GitHub
-                </a>
+                
               </div>
             </div>
 
-            {!apiConfigured && (
-              <p className="mt-8 rounded-lg border border-border bg-bg-subtle px-4 py-3 text-sm text-text-muted">
-                Form delivery endpoint is not configured yet. You can still fill
-                the form for validation, or email us directly at{' '}
-                <a
-                  href={mailtoHref}
-                  className="text-navy font-medium underline underline-offset-2"
-                >
-                  {contactDetails.email}
-                </a>
-                .
-              </p>
-            )}
+            
           </div>
 
           {/* Right column — form */}
