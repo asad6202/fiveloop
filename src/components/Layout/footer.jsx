@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { FaLinkedin } from 'react-icons/fa';
 import fiveloopLogo from '../../assets/footer-logo.png';
+import { services } from '../../data/services';
 
 const Footer = () => {
   return (
@@ -22,21 +23,16 @@ const Footer = () => {
           <div>
             <h6 className="text-sm font-semibold uppercase tracking-wider mb-4 text-white">Services</h6>
             <ul className="flex flex-col gap-3 text-sm text-white/60">
-              <li>
-                <Link to="/services" className="hover:text-gold transition-colors duration-150">Full Stack Dev</Link>
-              </li>
-              <li>
-                <Link to="/services" className="hover:text-gold transition-colors duration-150">SaaS & MVP</Link>
-              </li>
-              <li>
-                <Link to="/services" className="hover:text-gold transition-colors duration-150">Real-time Apps</Link>
-              </li>
-              <li>
-                <Link to="/services" className="hover:text-gold transition-colors duration-150">Legacy Systems</Link>
-              </li>
-              <li>
-                <Link to="/services" className="hover:text-gold transition-colors duration-150">API Integration</Link>
-              </li>
+              {services.map((service) => (
+                <li key={service.slug}>
+                  <Link
+                    to={`/services/${service.slug}`}
+                    className="hover:text-gold transition-colors duration-150"
+                  >
+                    {service.title}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
